@@ -1,0 +1,16 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/alembic/__pycache__/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Env
+backend/.env
+frontend/.env
+frontend/.env.local
